@@ -2,8 +2,8 @@
 
 Computer Science & Engineering graduate building practical full-stack web applications and applied machine learning systems. I primarily work with **Next.js, React, TypeScript, FastAPI, Node.js, PostgreSQL, MongoDB, Supabase**, and **Python (ML / AI)** — from Figma design systems to tested production deployments.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kshamza.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kshamza.me)
-[![View CV](https://img.shields.io/badge/View_CV-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/1HF5q5r6IKV032aNv2alA7aKrCICMGIAF/view?usp=drive_link)
+[![kshamza.me](https://img.shields.io/badge/kshamza.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kshamza.me)
+[![View CV](https://img.shields.io/badge/View_CV-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://kshamza.me/Kazi_Shah_Hamza_CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kazishahhamza/)
 [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:kazihamza.swe@gmail.com)
 [![X](https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KaziShahHamza)
