@@ -1,161 +1,131 @@
 # Hi, I'm Hamza
 
-I’m a Computer Science and Engineering graduate focused on building practical web applications, solving real-world problems, and becoming a stronger software engineer.
+Computer Science & Engineering graduate building practical full-stack web applications and applied machine learning systems. I primarily work with **Next.js, React, TypeScript, FastAPI, Node.js, PostgreSQL, MongoDB, Supabase**, and **Python (ML / AI)** — from Figma design systems to tested production deployments.
 
-I primarily work with **React, Next.js, TypeScript, JavaScript, Node.js, Express, PostgreSQL, MongoDB, and REST APIs**, with hands-on experience in **Python and Machine Learning**.
-
----
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kazishahhamza/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KaziShahHamza)
-[![DEV.to](https://img.shields.io/badge/DEV.to-000000?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/kazishah_hamza)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=yellow)](https://leetcode.com/u/KaziShahHamza/)
-[![NeetCode](https://img.shields.io/badge/NeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=white)](https://neetcode.io/user/SoaringBajoran322)
-
-
-<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](YOUR_DOMAIN) -->
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kazihamza.swe@gmail.com)
-[![Download CV](https://img.shields.io/badge/Download%20CV-Download-blue?style=for-the-badge)](https://drive.google.com/file/d/1HF5q5r6IKV032aNv2alA7aKrCICMGIAF/view?usp=drive_link)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kazishahhamza/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/KaziShahHamza)
+[![DEV.to](https://img.shields.io/badge/DEV.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/kazishah_hamza)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1A1A1A?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/KaziShahHamza/)
+[![NeetCode](https://img.shields.io/badge/NeetCode-1A1A1A?style=flat-square&logo=leetcode&logoColor=white)](https://neetcode.io/user/SoaringBajoran322)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kazihamza.swe@gmail.com)
+[![Download CV](https://img.shields.io/badge/Download_CV-2563EB?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1HF5q5r6IKV032aNv2alA7aKrCICMGIAF/view?usp=drive_link)
 
 ---
 
-## Contribution Streak
+## Featured Projects
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=KaziShahHamza&theme=github-dark&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <h3>MediSync-BD</h3>
+      <p>Full-stack personal health dashboard &amp; blood donor platform with AI health summaries, OTP auth, guest sandbox, and 1-page clinical PDF reports.</p>
+      <p><strong>Stack:</strong> React 19, Vite, Tailwind CSS, Node.js, Express, MongoDB, Gemini AI, Cloudinary</p>
+      <p>
+        <a href="https://medisync-tan.vercel.app/"><strong>Live Demo</strong></a> ·
+        <a href="https://github.com/KaziShahHamza/MediSync-BD"><strong>Repo</strong></a> ·
+        <a href="https://www.figma.com/design/Bdd2oF2yPWNJZDqm08U31k/MediSync?node-id=0-1&t=eSfSu3Ak84MerSCx-1"><strong>Figma</strong></a>
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>Wildfire Prediction</h3>
+      <p>B.Sc. thesis &amp; live 3-day California wildfire risk forecasting app using XGBoost (<strong>0.981 ROC-AUC</strong>), NASA MODIS/FIRMS, Open-Meteo, and SHAP explainability.</p>
+      <p><strong>Stack:</strong> Python, XGBoost, SHAP, Scikit-Learn, Pandas, Streamlit, Google Earth Engine</p>
+      <p>
+        <a href="https://wildfire-prediction-forecast-webapp.streamlit.app"><strong>Live Demo</strong></a> ·
+        <a href="https://github.com/KaziShahHamza/Wildfire-Prediction-Thesis-App"><strong>Repo</strong></a> ·
+        <a href="https://github.com/KaziShahHamza/Wildfire-Prediction-Thesis-App/blob/main/RESEARCH/thesis/thesis-wildfire-prediction-2026.pdf"><strong>Thesis PDF</strong></a>
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>CampusBoard</h3>
+      <p>University community, anonymous complaint board, campus events, and real-time Socket.IO chat with dual-layer slang + Gemini AI moderation.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Supabase, Socket.IO, Gemini AI</p>
+      <p>
+        <a href="https://campusboard-five-ebon.vercel.app"><strong>Live Demo</strong></a> ·
+        <a href="https://github.com/KaziShahHamza/CampusBoard"><strong>Repo</strong></a> ·
+        <a href="https://www.figma.com/design/sPRXUQUE1JFRa4xVzCDVHk/CampusBoard?node-id=0-1&t=Nx5aWrEOSODgDQNI-1"><strong>Figma</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## GitHub Stats
+## Tech Stack
+
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Frontend**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+
+**Backend & APIs**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Databases & Storage**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+
+**AI / Machine Learning**  
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-0F172A?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white)
+
+**Testing, DevOps & Tools**  
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_(Pop!__OS)-48B9C7?style=flat-square&logo=linux&logoColor=white)
+
+---
+
+## Research & Current Focus
+
+- **Undergraduate Thesis (Feb 2026):** *Machine Learning Approaches for Wildfire Prediction Using Weather and Seasonal Data* — 20-year (2002–2021) California multi-source study merging meteorological records, NASA MODIS satellite indices, and NASA FIRMS fire detections across 8 classifiers (**XGBoost: 0.981 ROC-AUC, 1.000 Recall**), deployed as a live 3-day forecasting app with SHAP explainability. Currently preparing the work for publication.
+- **DSA & Interview Prep:** Following the **NeetCode 250** roadmap in **C++**, targeting **300+ problems** across core data structures and algorithms.
+- **DevOps & Cloud:** Deepening hands-on skills in **Docker, CI/CD pipelines, Kubernetes, and cloud infrastructure**.
+- **Real-World Products:** Shipping practical, production-tested web applications tailored to real problems in the **Bangladesh** context.
+
+---
+
+## GitHub Stats & Activity
 
 <p align="center">
   <img src="./profile/stats.svg" height="170" alt="GitHub Stats" />
   <img src="./profile/top-langs.svg" height="170" alt="Top Languages" />
 </p>
 
----
-
-## Tech Stack
-
-### Languages
-
-[![C++](https://skillicons.dev/icons?i=cpp)](https://skillicons.dev)
-[![JavaScript](https://skillicons.dev/icons?i=js)](https://skillicons.dev)
-[![TypeScript](https://skillicons.dev/icons?i=ts)](https://skillicons.dev)
-[![Python](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
-[![Java](https://skillicons.dev/icons?i=java)](https://skillicons.dev)
-[![MySQL](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
-
-### Frontend
-
-[![React](https://skillicons.dev/icons?i=react)](https://skillicons.dev)
-[![Next.js](https://skillicons.dev/icons?i=nextjs)](https://skillicons.dev)
-[![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)](https://skillicons.dev)
-[![Material UI](https://skillicons.dev/icons?i=materialui)](https://skillicons.dev)
-
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge\&logo=reactrouter\&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge\&logo=reactquery\&logoColor=white)
-
-### Backend & APIs
-
-[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://skillicons.dev)
-[![Express.js](https://skillicons.dev/icons?i=express)](https://skillicons.dev)
-[![Django](https://skillicons.dev/icons?i=django)](https://skillicons.dev)
-
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socketdotio\&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge\&logo=clerk\&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)
-
-### Databases
-
-[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://skillicons.dev)
-[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://skillicons.dev)
-[![Prisma](https://skillicons.dev/icons?i=prisma)](https://skillicons.dev)
-
-![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-
-### Deployment & DevOps
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
-
-### AI / Machine Learning
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)
-
-
-### Tools
-
-[![Git](https://skillicons.dev/icons?i=git)](https://skillicons.dev)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://skillicons.dev)
-[![Postman](https://skillicons.dev/icons?i=postman)](https://skillicons.dev)
-[![Pop!\_OS](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
-
-![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![MongoDB Compass](https://img.shields.io/badge/MongoDB_Compass-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)
-
-<!--
----
-
-## Featured Projects
-
-### CampusBoard
-
-Full-stack community and real-time communication platform built with React, Node.js, Express, MongoDB, and Socket.IO.
-
-**Features:** JWT authentication, REST APIs, user interactions, real-time messaging, responsive UI.
-
-[Repository](https://github.com/KaziShahHamza/CampusBoard) · [Live Demo](YOUR_CAMPUSBOARD_LIVE_LINK)
-
----
-
-### MediSync
-
-Full-stack medicine management application built with React, Node.js, Express, PostgreSQL, and Prisma.
-
-**Features:** Authentication, medicine scheduling, reminders, health logging, CRUD operations, and responsive UI.
-
-[Repository](https://github.com/KaziShahHamza/MediSync) · [Live Demo](YOUR_MEDISYNC_LIVE_LINK)
-
----
-
-### Wildfire Prediction
-
-Machine learning research project for predicting wildfire risk using real-world environmental and satellite data.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, SHAP, Streamlit.
-
-[Repository](https://github.com/KaziShahHamza/Wildfire-2) · [Live Demo](YOUR_WILDFIRE_LIVE_LINK)
-
- -->
-
-
----
-
-### Currently Focusing On
-
-* **DSA & Coding Interview Preparation** - currently preparing for software engineering coding interviews by following the **NeetCode 250** roadmap with **C++**, targeting **300+ problems** across DSA topics.
-* **DevOps** - learning **Docker, Kubernetes, AWS, and cloud infrastructure**.
-* **Real-World Development** - building practical **BD-based** web solutions for real problems, particularly in the **Bangladesh** context.
-
-### Research
-
-My undergraduate thesis focuses on **California Wildfire Prediction using Machine Learning**, combining historical environmental data with live weather and environmental data to generate **3-day wildfire predictions**. I’m currently exploring opportunities to **publish the research**.
-
----
-
-<!--
-## LeetCode Stats
-
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/KaziShahHamza?theme=dark&font=baloo&ext=heatmap" />
+  <img src="https://streak-stats.demolab.com?user=KaziShahHamza&theme=github-dark&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
-
- -->
-
