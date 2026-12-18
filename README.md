@@ -5,11 +5,12 @@ Computer Science & Engineering graduate building practical full-stack web applic
 [![kshamza.me](https://img.shields.io/badge/kshamza.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kshamza.me)
 [![View CV](https://img.shields.io/badge/View_CV-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://kshamza.me/Kazi_Shah_Hamza_CV.pdf)
 [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:kazihamza.swe@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kazishahhamza/)
-[![X](https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KaziShahHamza)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=)](https://www.linkedin.com/in/kazishahhamza/)[![X](https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KaziShahHamza)
 [![DEV.to](https://img.shields.io/badge/DEV.to-161B22?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/kazishah_hamza)
 [![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/KaziShahHamza/)
 [![NeetCode](https://img.shields.io/badge/NeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=white)](https://neetcode.io/user/SoaringBajoran322)
+
+
 
 ---
 
@@ -126,7 +127,7 @@ Computer Science & Engineering graduate building practical full-stack web applic
 
 ## Research & Current Focus
 
-- **Undergraduate Thesis (Feb 2026):** *Machine Learning Approaches for Wildfire Prediction Using Weather and Seasonal Data* — 20-year (2002–2021) California multi-source study merging meteorological records, NASA MODIS satellite indices, and NASA FIRMS fire detections across 8 classifiers (**XGBoost: 0.981 ROC-AUC, 1.000 Recall**), deployed as a live 3-day forecasting app with SHAP explainability. Currently preparing the work for publication.
+- **Undergraduate Thesis (Feb 2026):** *Machine Learning Approaches for Wildfire Prediction Using Weather and Seasonal Data* — 20-year (2002–2021) California multi-source study merging meteorological records, NASA MODIS satellite indices, and NASA FIRMS fire detections across 8 classifiers (**XGBoost: 0.981 ROC-AUC**), deployed as a live 3-day forecasting app with SHAP explainability. Currently preparing the work for publication.
 - **DSA & Interview Prep:** Following the **NeetCode 250** roadmap in **C++**, targeting **300+ problems** across core data structures and algorithms.
 - **DevOps & Cloud:** Deepening hands-on skills in **Docker, CI/CD pipelines, Kubernetes, and cloud infrastructure**.
 - **Real-World Products:** Shipping practical, production-tested web applications tailored to real problems in the **Bangladesh** context.
