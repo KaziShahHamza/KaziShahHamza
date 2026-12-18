@@ -4,8 +4,8 @@ Computer Science & Engineering graduate building practical full-stack web applic
 
 [![kshamza.me](https://img.shields.io/badge/kshamza.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kshamza.me)
 [![View CV](https://img.shields.io/badge/View_CV-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://kshamza.me/Kazi_Shah_Hamza_CV.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kazishahhamza/)
 [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:kazihamza.swe@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kazishahhamza/)
 [![X](https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KaziShahHamza)
 [![DEV.to](https://img.shields.io/badge/DEV.to-161B22?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/kazishah_hamza)
 [![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/KaziShahHamza/)
@@ -19,7 +19,7 @@ Computer Science & Engineering graduate building practical full-stack web applic
   <tr>
     <td width="33.3%" valign="top">
       <h3>MediSync-BD</h3>
-      <p>Full-stack personal health dashboard &amp; blood donor platform with AI health summaries, OTP auth, guest sandbox, and 1-page clinical PDF reports.</p>
+      <p>Full-stack personal health dashboard &amp; blood donor platform with AI health summaries, guest sandbox, and 1-page clinical PDF reports.</p>
       <p>
         <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mongodb&theme=dark" height="26" alt="React, Vite, Tailwind CSS, Node.js, Express, MongoDB" />
         <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="22" alt="Gemini AI" title="Gemini AI" />
@@ -33,7 +33,7 @@ Computer Science & Engineering graduate building practical full-stack web applic
     </td>
     <td width="33.3%" valign="top">
       <h3>Wildfire Prediction</h3>
-      <p>B.Sc. thesis &amp; live 3-day California wildfire risk forecasting app using XGBoost (<strong>0.981 ROC-AUC</strong>), NASA MODIS/FIRMS, Open-Meteo, and SHAP explainability.</p>
+      <p>B.Sc. thesis &amp; live 3-day California wildfire forecasting app using trained ML model, NASA MODIS/FIRMS, Open-Meteo, and SHAP explainable AI.</p>
       <p>
         <img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" height="26" alt="Python, Scikit-Learn" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="24" alt="Pandas" title="Pandas" />
@@ -103,11 +103,11 @@ Computer Science & Engineering graduate building practical full-stack web applic
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-161B22?style=for-the-badge&logo=cloudinary&logoColor=3448C5)
 
 **AI / Machine Learning**  
-![XGBoost](https://img.shields.io/badge/XGBoost-161B22?style=for-the-badge&logo=python&logoColor=189FDD)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-161B22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 ![SHAP](https://img.shields.io/badge/SHAP-161B22?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Google Colab](https://img.shields.io/badge/Google_Colab-161B22?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
 ![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
 ![Google Earth Engine](https://img.shields.io/badge/Earth_Engine-161B22?style=for-the-badge&logo=googleearth&logoColor=4285F4)
 
@@ -116,12 +116,11 @@ Computer Science & Engineering graduate building practical full-stack web applic
 ![Pytest](https://img.shields.io/badge/Pytest-161B22?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
 ![Playwright](https://img.shields.io/badge/Playwright-161B22?style=for-the-badge&logo=playwright&logoColor=2EAD33)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-161B22?style=for-the-badge&logo=render&logoColor=46E3B7)
 ![Figma](https://img.shields.io/badge/Figma-161B22?style=for-the-badge&logo=figma&logoColor=F24E1E)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux_(Pop!__OS)-161B22?style=for-the-badge&logo=linux&logoColor=48B9C7)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=48B9C7)
 
 ---
 
