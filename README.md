@@ -1,6 +1,6 @@
 # Hi, I'm Hamza
 
-Computer Science & Engineering graduate building practical full-stack web applications and applied machine learning systems. I primarily work with **Next.js, React, TypeScript, FastAPI, Node.js, PostgreSQL, MongoDB, Supabase**, and **Python (ML / AI)** — from Figma design systems to tested production deployments.
+Computer Science & Engineering graduate building practical full-stack web applications and applied machine learning systems. I primarily work with **Next.js, React, TypeScript, FastAPI, Node.js, PostgreSQL, MongoDB, Supabase**, and **Python (ML / AI)** - from Figma design systems to tested production deployments.
 
 [![kshamza.me](https://img.shields.io/badge/kshamza.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kshamza.me)
 [![View CV](https://img.shields.io/badge/View_CV-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://kshamza.me/Kazi_Shah_Hamza_CV.pdf)
