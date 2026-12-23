@@ -1,6 +1,10 @@
 # Hi, I'm Hamza
 
-Computer Science & Engineering graduate building practical full-stack web applications and applied machine learning systems. I primarily work with **Next.js, React, TypeScript, FastAPI, Node.js, PostgreSQL, MongoDB, Supabase**, and **Python (ML / AI)** - from Figma design systems to tested production deployments.
+Computer Science & Engineering graduate and **Full-Stack Software Engineer** based in Dhaka, Bangladesh. I design, build, and ship production web apps and applied AI/ML systems using **Next.js, React, TypeScript, Node.js, FastAPI, Python, PostgreSQL, and MongoDB**.
+
+- **Production & Freelance:** Shipping live client systems (`sevenwear.live`, `mlpbd.com`) with REST APIs, courier/media integrations, and SEO/analytics.
+- **Applied AI & ML:** Built a 20-year NASA satellite wildfire forecasting app (`XGBoost`, `SHAP`, `Google Earth Engine`) and Gemini-powered multimodal/moderation pipelines.
+- **Engineering Standards:** Automated unit, integration & E2E testing (`Pytest`, `Vitest`, `Playwright`), security hardening, GitHub Actions CI/CD, and Agentic AI dev workflows (`MCP`, custom subagents & skills).
 
 [![kshamza.me](https://img.shields.io/badge/kshamza.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kshamza.me)
 [![View CV](https://img.shields.io/badge/View_CV-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://kshamza.me/Kazi_Shah_Hamza_CV.pdf)
