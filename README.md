@@ -1,6 +1,6 @@
 # Hi, I'm Hamza
 
-Computer Science & Engineering graduate and **Full-Stack Software Engineer** based in Dhaka, Bangladesh. I design, build, and ship production web apps and applied AI/ML systems using **Next.js, React, TypeScript, Node.js, FastAPI, Python, PostgreSQL, and MongoDB**.
+Computer Science & Engineering graduate and **Full-Stack Software Engineer** based in Dhaka, Bangladesh. I design, build, and ship production web apps and applied AI/ML systems using **Python, FastAPI, Next.js, React, TypeScript, Node.js, PostgreSQL, and MongoDB**.
 
 - **Production & Freelance:** Shipping live client systems (`sevenwear.live`, `mlpbd.com`) with REST APIs, courier/media integrations, and SEO/analytics.
 - **Applied AI & ML:** Built a 20-year NASA satellite wildfire forecasting app (`XGBoost`, `SHAP`, `Google Earth Engine`) and Gemini-powered multimodal/moderation pipelines.
