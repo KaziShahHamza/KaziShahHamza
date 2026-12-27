@@ -133,7 +133,6 @@ Computer Science & Engineering graduate and **Full-Stack Software Engineer** bas
 ## Research & Current Focus
 
 - **Undergraduate Thesis (Feb 2026):** *Machine Learning Approaches for Wildfire Prediction Using Weather and Seasonal Data* — 20-year (2002–2021) California multi-source study merging meteorological records, NASA MODIS satellite indices, and NASA FIRMS fire detections across 8 classifiers (**XGBoost: 0.981 ROC-AUC**), deployed as a live 3-day forecasting app with SHAP explainability. Currently preparing the work for publication.
-- **DSA & Interview Prep:** Following the **NeetCode 250** roadmap in **C++**, targeting **300+ problems** across core data structures and algorithms.
 - **DevOps & Cloud:** Deepening hands-on skills in **Docker, CI/CD pipelines, Kubernetes, and cloud infrastructure**.
 - **Real-World Products:** Shipping practical, production-tested web applications tailored to real problems in the **Bangladesh** context.
 
