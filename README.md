@@ -13,7 +13,7 @@ Computer Science & Engineering graduate and **Full-Stack Software Engineer** bas
 [![X](https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KaziShahHamza)
 [![DEV.to](https://img.shields.io/badge/DEV.to-161B22?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/kazishah_hamza)
 [![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/KaziShahHamza/)
-<!-- [![NeetCode](https://img.shields.io/badge/NeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=white)](https://neetcode.io/user/SoaringBajoran322) -->
+[![NeetCode](https://img.shields.io/badge/NeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=white)](https://neetcode.io/user/SoaringBajoran322)
 
 
 
